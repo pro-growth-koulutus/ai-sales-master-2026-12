@@ -2,7 +2,7 @@
 
 Tässä repossa ovat AI Sales Master -ohjelman ohjeet ja työpohjat tekoälylle. Kun liität repon omaan tekoälypalveluusi, tekoäly toimii valmentajanasi ja työparinasi koko ohjelman ajan. Se käyttää harjoituksia, työpohjia ja tutkinnon ohjeita ja auttaa soveltamaan niitä omaan yritykseesi. Diaesitykset ja muut koulutuksen materiaalit jaetaan erikseen.
 
-Pro Growth päivittää repoa ohjelman aikana. ChatGPT lukee repon uusimman version jokaisella kysymyksellä. Copilot lukee sen, kun kysymyksessä on repon osoite. Claude lukee uusimman version, kun GitHub on yhdistetty Clauden liittimiin. Geminissä tuo repo uudelleen jokaiseen uuteen keskusteluun. Liittämisohje on tiedostossa [github-liitanta.md](github-liitanta.md).
+Pro Growth päivittää repoa ohjelman aikana. ChatGPT lukee repon uusimman version jokaisella kysymyksellä. Copilot lukee uusimman version, kun GitHub-liitin on päällä. Claude lukee uusimman version, kun GitHub on yhdistetty Clauden liittimiin. Geminissä tuo repo uudelleen jokaiseen uuteen keskusteluun. Liittämisohje on tiedostossa [github-liitanta.md](github-liitanta.md).
 
 ## Näin käytät repoa
 

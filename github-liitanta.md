@@ -41,9 +41,8 @@ Päivitykset: ChatGPT hakee sisällön reposta jokaisella kysymyksellä, joten p
 
 1. Avaa Copilot Chat ja valitse ••• → Settings → Sources → GitHub → Connect.
 2. Ensimmäisellä kerralla yhteys tehdään Teamsin kautta. Palaa sen jälkeen Copilot Chattiin, valitse GitHubin kohdalla uudelleen Connect ja hyväksy liitos.
-3. Kirjoita repon osoite kysymykseesi. Copilotin haku ei löydä repoa ilman osoitetta.
 
-Copilot Chatin projektissa GitHub-liittimen voi kytkeä päälle vasta, kun keskustelussa on ensimmäinen viesti. Aloita keskustelu ilman liitintä, esimerkiksi viestillä "Aloitetaan". Kytke sitten GitHub päälle ja kirjoita pyyntö repon osoitteen kanssa.
+Copilot Chatin projektissa GitHub-liittimen voi kytkeä päälle vasta, kun keskustelussa on ensimmäinen viesti. Aloita keskustelu ilman liitintä, esimerkiksi viestillä "Aloitetaan". Kytke sitten GitHub päälle ja kirjoita pyyntö.
 
 Jos Teams ei salli sovellusta, yrityksesi Microsoft 365 -ylläpitäjä voi sallia sen.
 
