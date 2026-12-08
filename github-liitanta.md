@@ -70,7 +70,7 @@ Kysy apua omalta tekoälyltäsi. Se osaa neuvoa oman palvelunsa asetuksissa vaih
 
 Valikot muuttuvat usein, joten näytä tekoälylle, mitä ruudulla näkyy. Kuvakaappaus on siihen paras tapa. Tekoäly näkee kuvasta, missä kohdassa olet, ja neuvoo seuraavan valinnan. Windowsissa kuvakaappaus otetaan näppäimillä Windows + Shift + S ja Macissa Cmd + Shift + 4, ja kuva liitetään keskusteluun. Rajaa kuvaan vain se ikkuna, jota kysymys koskee.
 
-Jos liittäminen ei onnistu, käytä tiedostoina saamiasi työpohjia. Kouluttajat auttavat myös koulutuspäivänä 10.12.
+Jos liittäminen ei onnistu, käytä tiedostoina saamiasi työpohjia. Kouluttajat auttavat myös koulutuspäivänä.
 
 ## Lähteet
 

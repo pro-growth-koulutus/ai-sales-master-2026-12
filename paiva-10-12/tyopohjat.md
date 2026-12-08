@@ -68,7 +68,7 @@ esimerkkiyrityksen karttaa pohjana.
 
 ## Päivän jälkeen: nykytila ja kustannusrakenne
 
-Tällä kehotteella teet tutkinnon dokumentin 1 nykytilan ja kustannusrakenteen. Dokumentti palautetaan 31.1.2027 mennessä.
+Tällä kehotteella teet tutkinnon dokumentin 1 nykytilan ja kustannusrakenteen.
 
 **Työpohja D**
 

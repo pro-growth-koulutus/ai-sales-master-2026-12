@@ -1,6 +1,6 @@
 # Dokumentti 2: myyntisuunnitelma ja sen toteutus
 
-Tutkinnon osa Myynnin ja asiakaspalvelun suunnittelu ja toteuttaminen, 60 osp. Ensimmäinen versio tehdään ennen 14.1.2027 koulutuspäivän 10.12. tuotoksista. Suunnitelmaa toteutetaan ja täydennetään ohjelman aikana, ja toteutus ja arviointi ovat valmiina 13.5.2027 mennessä. Suunnitelma kuvaa, miten yrityksesi tekee myyntiä: kohdeasiakkaat, ostajat, tarjooma, tavoitteet, kanavat, kontaktointi ja seuranta.
+Tutkinnon osa Myynnin ja asiakaspalvelun suunnittelu ja toteuttaminen, 60 osp. Ensimmäinen versio tehdään koulutuspäivän 10.12. tuotoksista. Suunnitelmaa toteutetaan ja täydennetään ohjelman aikana. Suunnitelma kuvaa, miten yrityksesi tekee myyntiä: kohdeasiakkaat, ostajat, tarjooma, tavoitteet, kanavat, kontaktointi ja seuranta.
 
 ## Työpohjan diat ja mistä sisältö tulee
 

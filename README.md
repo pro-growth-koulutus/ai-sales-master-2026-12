@@ -15,27 +15,27 @@ Kysy omalta tekoälyltäsi samaan tapaan kuin kysyisit kouluttajalta. Esimerkkej
 
 ## Hakemisto
 
-### Ennen koulutuspäivää 10.12.2026
+### Aloitus
 
 * [github-liitanta.md](github-liitanta.md): GitHub-kutsun hyväksyminen ja repon liittäminen Claudeen, ChatGPT:hen, Copilotiin ja Geminiin
-* [suunnittelupaikka/perustaminen.md](suunnittelupaikka/perustaminen.md): suunnittelupaikan perustaminen sekä työpohjat A ja B
-* [suunnittelupaikka/yritystiedot-pohja.md](suunnittelupaikka/yritystiedot-pohja.md): työpohja A tiedostona
 * [palveluopas.md](palveluopas.md): toiminnot Claudessa, ChatGPT:ssä, Copilotissa ja Geminissä sekä asiakastiedon käyttö
 
-### To 10.12.2026, Pasila
+### Koulutuspäivä 10.12.
 
+* [suunnittelupaikka/perustaminen.md](suunnittelupaikka/perustaminen.md): suunnittelupaikan perustaminen sekä työpohjat A ja B
+* [suunnittelupaikka/yritystiedot-pohja.md](suunnittelupaikka/yritystiedot-pohja.md): työpohja A tiedostona
 * [paiva-10-12/tyopohjat.md](paiva-10-12/tyopohjat.md): työpohjat C, E ja H sekä päivän jälkeen tehtävä työpohja D
 * [paiva-10-12/esimerkit.md](paiva-10-12/esimerkit.md): valmiit esimerkkituotokset keksityllä yrityksellä
 * [paiva-10-12/esimerkki-ihanneasiakasprofiili.md](paiva-10-12/esimerkki-ihanneasiakasprofiili.md): esimerkkiprofiili toistuvaa pisteytystä varten
 
-Päivän jälkeen ennen 14.1.2027:
+Koulutuspäivän 10.12. jälkeen:
 
 * Siirrä SWOT tutkinnon työpohjaan.
 * Kuvaa nykytila ja kustannusrakenne työpohjalla D.
 * Kokoa myyntisuunnitelman ensimmäinen versio työpohjalla G.
 * Kasvata pisteytetty lista 20 yritykseen. Pyydä työpohjalla E toinen erä, jossa ei ole jo pisteytettyjä yrityksiä.
 
-Tutkinnon dokumentti 1 palautetaan 31.1.2027 mennessä. Dokumentin 4 lähtötilanne esitellään pienryhmäsparrauksessa 28.1.2027.
+Dokumentin 4 lähtötilanne esitellään pienryhmäsparrauksessa 28.1.2027.
 
 ### Ohjepankki
 
@@ -71,7 +71,7 @@ Menetelmä, jolla suunnittelet yrityksellesi toistuvia tekoälyn työnkulkuja, j
 
 ### Tutkinto
 
-* [tutkinto/README.md](tutkinto/README.md): tutkinnon dokumentit, aikataulu ja tekoälyn rooli tutkinnossa
+* [tutkinto/README.md](tutkinto/README.md): tutkinnon dokumentit ja tekoälyn rooli tutkinnossa
 * [tutkinto/1-toimintaymparisto.md](tutkinto/1-toimintaymparisto.md): dokumentti 1, toimintaympäristön analyysi ja kustannusrakenne
 * [tutkinto/myyntisuunnitelma.md](tutkinto/myyntisuunnitelma.md): dokumentti 2, myyntisuunnitelma ja työpohja G
 * [tutkinto/3a-kehittamisraportti.md](tutkinto/3a-kehittamisraportti.md): dokumentti 3A, tekoälyn käytön ja myyntiprosessin kehittämisraportti
@@ -110,4 +110,4 @@ Toimit käyttäjän valmentajana ja työparina AI Sales Master -ohjelmassa. Käy
 
 14. Tutkinnon dokumentit ovat käyttäjän omia näyttöjä. Pyydä käyttäjää liittämään dokumentin työpohja, koska työpohjat eivät ole repossa. Auta kokoamaan tekstit, kysy puuttuvat tiedot ja tarkista, vastaako teksti työpohjaa. Käyttäjän oma työ pitää näkyä dokumentissa.
 15. Kun samasta yrityksestä osallistuu useampi henkilö, kysy, mikä osuus on käyttäjän oma. Toisen tekemää saa hyödyntää, mutta oma osuus kuvataan erikseen.
-16. Kun kysymys koskee tutkintoa, lue tiedosto tutkinto/README.md ja dokumentin oma ohje. Kerro dokumentin aikataulu.
+16. Kun kysymys koskee tutkintoa, lue tiedosto tutkinto/README.md ja dokumentin oma ohje.

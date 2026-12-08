@@ -1,16 +1,16 @@
-# Tutkinto: dokumentit ja aikataulu
+# Tutkinto: dokumentit
 
 AI Sales Masterissa suoritetaan liiketoiminnan ammattitutkinto, 150 osp. Osaaminen näytetään käytännön työssä, ja viisi kirjallista dokumenttia todentavat sen. Jokaiselle dokumentille on PowerPoint-työpohja, jonka saat kouluttajalta. Valmiit dokumentit viedään näyttöportfolioon itslearningiin.
 
-| Vaihe | Tutkinnon osa | Dokumentti | Aikataulu | Ohje |
-|---|---|---|---|---|
-| 1 Toimintaympäristö | Liiketoiminnan tehtävissä toimiminen, 30 osp | 1. Toimintaympäristön analyysi (SWOT) ja kustannusrakenteen kuvaus | SWOT työpohjaan ennen 14.1.2027, palautus 31.1.2027 | [1-toimintaymparisto.md](1-toimintaymparisto.md) |
-| 2 Myyntisuunnitelma | Myynnin ja asiakaspalvelun suunnittelu ja toteuttaminen, 60 osp | 2. Myyntisuunnitelma ja sen toteutus | Ensimmäinen versio ennen 14.1.2027, toteutus ja arviointi 13.5.2027 mennessä | [myyntisuunnitelma.md](myyntisuunnitelma.md) |
-| 3 Myynnin tehostaminen tekoälyllä | Tekoälyn hyödyntäminen työprosessissa, 15 osp | 3A. Tekoälyn käytön ja myyntiprosessin kehittämisraportti | Valmis 13.5.2027 mennessä | [3a-kehittamisraportti.md](3a-kehittamisraportti.md) |
-| 3 Myynnin tehostaminen tekoälyllä | Digikyvykkyyden edistäminen työyhteisössä, 15 osp | 3B. Työyhteisön digikyvykkyyden kehittämissuunnitelma | Valmis 13.5.2027 mennessä | [3b-digikyvykkyys.md](3b-digikyvykkyys.md) |
-| 4 Erillinen kehittämisprojekti | Projektin suunnittelu ja toteuttaminen, 30 osp | 4. Kehittämisprojektin projektisuunnitelma ja tulosten dokumentointi | Lähtötilanne valmiina pienryhmäsparraukseen 28.1.2027, esittely 13.5.2027 | [4-kehittamisprojekti.md](4-kehittamisprojekti.md) |
+| Vaihe | Tutkinnon osa | Dokumentti | Ohje |
+|---|---|---|---|
+| 1 Toimintaympäristö | Liiketoiminnan tehtävissä toimiminen, 30 osp | 1. Toimintaympäristön analyysi (SWOT) ja kustannusrakenteen kuvaus | [1-toimintaymparisto.md](1-toimintaymparisto.md) |
+| 2 Myyntisuunnitelma | Myynnin ja asiakaspalvelun suunnittelu ja toteuttaminen, 60 osp | 2. Myyntisuunnitelma ja sen toteutus | [myyntisuunnitelma.md](myyntisuunnitelma.md) |
+| 3 Myynnin tehostaminen tekoälyllä | Tekoälyn hyödyntäminen työprosessissa, 15 osp | 3A. Tekoälyn käytön ja myyntiprosessin kehittämisraportti | [3a-kehittamisraportti.md](3a-kehittamisraportti.md) |
+| 3 Myynnin tehostaminen tekoälyllä | Digikyvykkyyden edistäminen työyhteisössä, 15 osp | 3B. Työyhteisön digikyvykkyyden kehittämissuunnitelma | [3b-digikyvykkyys.md](3b-digikyvykkyys.md) |
+| 4 Erillinen kehittämisprojekti | Projektin suunnittelu ja toteuttaminen, 30 osp | 4. Kehittämisprojektin projektisuunnitelma ja tulosten dokumentointi | [4-kehittamisprojekti.md](4-kehittamisprojekti.md) |
 
-Taulukon päivät ovat ohjelman tavoitepäiviä. Dokumentin 1 palautuspäivä on 31.1.2027. Muiden dokumenttien virallinen palautuspäivä vahvistetaan kouluttajalta.
+Palautuspäivät saat kouluttajalta.
 
 Vaiheen 3 dokumentit ovat yksi kokonaisuus: ensin kehität myyntiprosessia tekoälyllä (3A), ja sitten välität osaamisen työyhteisöllesi (3B). Dokumentit 3A ja 4 ovat erillisiä näyttöjä. Jos haluat käyttää niissä samaa myyntiprosessin vaihetta, sovi siitä kouluttajan kanssa.
 

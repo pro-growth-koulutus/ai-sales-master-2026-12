@@ -1,6 +1,6 @@
-# Suunnittelupaikan perustaminen ennen 10.12.
+# Suunnittelupaikan perustaminen
 
-Ohjelman työ tehdään yhdessä pysyvässä työtilassa, jota kutsumme suunnittelupaikaksi. Perusta se ennen koulutuspäivää, niin pääset 10.12. suoraan harjoituksiin.
+Ohjelman työ tehdään yhdessä pysyvässä työtilassa, jota kutsumme suunnittelupaikaksi. Se perustetaan koulutuspäivänä 10.12.
 
 ## 1. Perusta suunnittelupaikka
 
@@ -97,4 +97,4 @@ Kenelle myymme parhaiten, lyhyesti. Ihanneasiakasprofiili pistetasoineen on oman
 
 Kirjoita suunnittelupaikkaan: "Mitkä otsikot yritystiedoissani on?" Vastauksessa pitäisi näkyä yritystietojen neljä otsikkoa. Jos ne puuttuvat, tiedosto ei ole liitettynä.
 
-Tuo 10.12. mukaan oma kone, jolla tekoälypalvelu on kirjautuneena. Jos perustaminen ei onnistu, kouluttajat auttavat päivän alussa.
+Jos perustaminen ei onnistu, kouluttajat auttavat.

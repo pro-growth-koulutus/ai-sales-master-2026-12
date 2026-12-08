@@ -1,6 +1,6 @@
 # Dokumentti 1: toimintaympäristön analyysi ja kustannusrakenteen kuvaus
 
-Tutkinnon osa Liiketoiminnan tehtävissä toimiminen, 30 osp. SWOT siirretään työpohjaan ennen 14.1.2027, ja dokumentti palautetaan 31.1.2027. Dokumentissa analysoit toimintaympäristön ja oman liiketoiminnan nykytilan suhteessa siihen. Analyysia käytät myöhemmin asiakashankinnan suunnittelussa.
+Tutkinnon osa Liiketoiminnan tehtävissä toimiminen, 30 osp. Dokumentissa analysoit toimintaympäristön ja oman liiketoiminnan nykytilan suhteessa siihen. Analyysia käytät myöhemmin asiakashankinnan suunnittelussa.
 
 ## Työpohjan diat ja mistä sisältö tulee
 

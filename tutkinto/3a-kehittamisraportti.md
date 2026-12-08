@@ -1,6 +1,6 @@
 # Dokumentti 3A: tekoälyn käytön ja myyntiprosessin kehittämisraportti
 
-Tutkinnon osa Tekoälyn hyödyntäminen työprosessissa, 15 osp. Valmis 13.5.2027 mennessä. Raportissa valitset yhden prosessin vaiheen, kokeilet siinä tekoälyä, arvioit tuloksia kriittisesti ja kuvaat käyttöönoton.
+Tutkinnon osa Tekoälyn hyödyntäminen työprosessissa, 15 osp. Raportissa valitset yhden prosessin vaiheen, kokeilet siinä tekoälyä, arvioit tuloksia kriittisesti ja kuvaat käyttöönoton.
 
 ## Työpohjan kaksi versiota
 

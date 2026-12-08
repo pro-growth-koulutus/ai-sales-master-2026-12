@@ -1,6 +1,6 @@
 # Dokumentti 3B: työyhteisön digikyvykkyyden kehittämissuunnitelma
 
-Tutkinnon osa Digikyvykkyyden edistäminen työyhteisössä, 15 osp. Valmis 13.5.2027 mennessä. Dokumentti kuvaa, miten välität tekoälyllä tehostetun myynnin osaamisen työyhteisöllesi. Tavoite on, että muutkin osaavat tehdä myyntiä tehostetusti. Dokumentti jatkaa dokumenttia 3A: siinä kokeiltu ja käyttöön otettu ratkaisu on usein se, jota opetat muille.
+Tutkinnon osa Digikyvykkyyden edistäminen työyhteisössä, 15 osp. Dokumentti kuvaa, miten välität tekoälyllä tehostetun myynnin osaamisen työyhteisöllesi. Tavoite on, että muutkin osaavat tehdä myyntiä tehostetusti. Dokumentti jatkaa dokumenttia 3A: siinä kokeiltu ja käyttöön otettu ratkaisu on usein se, jota opetat muille.
 
 ## Työpohjan kaksi versiota
 
