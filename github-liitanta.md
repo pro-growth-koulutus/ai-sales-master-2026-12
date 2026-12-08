@@ -21,13 +21,12 @@ Kun GitHub pyytää hyväksymään tekoälypalvelun sovelluksen, hyväksy se. Jo
 
 ### Claude
 
-1. Avaa suunnittelupaikkasi projekti.
-2. Valitse projektin tiedostojen kohdalla + → GitHub.
-3. Liitä repon osoite ja valitse koko repo.
+1. Yhdistä GitHub Claudeen kohdassa Customize → Connectors. Claude ohjaa sinut GitHubiin kirjautumaan ja hyväksymään sovelluksen.
+2. Repon osoite on suunnittelupaikkasi ohjeessa (työpohja B), joten Claude lukee repon sieltä. Keskusteluun repon voi liittää myös valikosta + → Add from GitHub.
 
-Ensimmäisellä kerralla Claude ohjaa sinut GitHubiin kirjautumaan. Keskusteluun repon voi liittää valikosta + → Add from GitHub.
+Päivitykset: Claude lukee repon uusimman version aina, kun se käyttää repoa.
 
-Päivitykset: projektiin liitetty repo pysyy liittämishetken versiona. Valitse reposta projektin tiedoissa Sync now jokaisen koulutuspäivän alussa.
+Repon voi liittää myös projektin tiedostoihin valinnalla Tiedostot → Lisää → GitHub. Projektiin liitetty repo pysyy liittämishetken versiona, ja sen päivittää repon rivin valikosta ••• → Synkronoi nyt (Sync now).
 
 ### ChatGPT
 
