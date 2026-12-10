@@ -1,10 +1,27 @@
-# GitHub-liitäntä: koulutuksen ohjeet omaan tekoälyysi
+# Koulutuksen ohjeet omaan tekoälyysi: linkki tai GitHub-liitäntä
 
-Koulutuksen ohjeet ja työpohjat ovat Pro Growthin GitHub-repossa https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Kun liität GitHubin tekoälypalveluusi, tekoäly lukee ohjeet suoraan reposta. Päivitämme repoa ohjelman aikana, ja tekoälysi näkee uudet työpohjat ilman uusia tiedostoja.
+Koulutuksen ohjeet ja työpohjat ovat Pro Growthin julkisessa GitHub-repossa https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Tekoäly lukee ne kahta reittiä:
 
-Liittäminen on vapaaehtoinen. Saat samat työpohjat myös tiedostoina, ja voit lisätä ne suunnittelupaikkaasi.
+| Reitti | Mitä tarvitset | Päivitykset |
+|---|---|---|
+| Linkki | Tekoälypalvelu, joka avaa verkko-osoitteita. GitHub-tunnusta ei tarvita. | Tekoäly lukee linkin uusimman version aina, kun annat linkin. |
+| GitHub-liitäntä | GitHub-tunnus ja liitäntä tekoälypalveluusi (kohdat 1–3) | Palvelukohtaiset, katso kohta 2. |
+
+Päivitämme repoa ohjelman aikana. Molemmilla reiteillä tekoälysi näkee uudet työpohjat ilman uusia tiedostoja. Jos tekoäly ei avaa linkkiä eikä liitäntä onnistu, saat työpohjat myös tiedostona.
+
+## Linkki
+
+Päivän 10.12. työpohjat, suunnittelupaikan perustaminen, muutossignaalien seuranta ja palveluopas ovat yhdessä tiedostossa:
+
+https://raw.githubusercontent.com/pro-growth-koulutus/ai-sales-master-2026-12/main/kaikki-10-12.md
+
+Anna linkki tekoälylle ennen ensimmäistä pyyntöä, esimerkiksi: "Lue tämä tiedosto ja tee yritystiedot työpohjalla A." Tekoälyn verkkohaun tai sivujen avaamisen pitää olla päällä. Copilotissa yrityksen ylläpitäjä voi rajata verkkohaun pois. Silloin käytä GitHub-liitäntää tai tiedostoa.
+
+Repon muut tiedostot avautuvat samalla tavalla. Osoitteessa vaihtuu vain tiedoston polku, esimerkiksi https://raw.githubusercontent.com/pro-growth-koulutus/ai-sales-master-2026-12/main/paiva-10-12/tyopohjat.md.
 
 ## 1. Hyväksy kutsu
+
+Kutsu koskee vain GitHub-liitäntää. Linkkireitti ei tarvitse kutsua.
 
 1. Saat sähköpostiisi GitHubin kutsun organisaatioon pro-growth-koulutus. Avaa kutsun linkki.
 2. Jos sinulla ei ole GitHub-tunnusta, luo se samalla sähköpostiosoitteella, johon kutsu tuli. GitHub lähettää sähköpostiisi vahvistuskoodin.
@@ -13,7 +30,7 @@ Liittäminen on vapaaehtoinen. Saat samat työpohjat myös tiedostoina, ja voit 
 
 Kutsu on voimassa seitsemän päivää. Jos se ehtii vanhentua, pyydä kouluttajalta uusi.
 
-Saat repoon lukuoikeuden. Voit lukea ohjeita, mutta et voi muuttaa niitä.
+Repo on julkinen. Voit lukea ohjeita, mutta et voi muuttaa niitä.
 
 ## 2. Liitä GitHub tekoälypalveluusi
 
@@ -25,6 +42,8 @@ Kun GitHub pyytää hyväksymään tekoälypalvelun sovelluksen, hyväksy se. Jo
 2. Repon osoite on suunnittelupaikkasi ohjeessa (työpohja B), joten Claude lukee repon sieltä. Keskusteluun repon voi liittää myös valikosta + → Add from GitHub.
 
 Päivitykset: Claude lukee repon uusimman version aina, kun se käyttää repoa.
+
+Tunnettu vika: Clauden henkilökohtaisilla tilauksilla GitHubin yhdistäminen voi pysähtyä ilmoitukseen "You don't have access to organization settings. Organization settings are available on Claude Team and Enterprise plans." Silloin repo ei näy Claudessa. Vialle ei ole ilmoitettu korjausta. Käytä silloin linkkiä. Claude Teamissa ja Enterprisessa työtilan omistajan pitää ensin sallia GitHub-liitäntä.
 
 Repon voi liittää myös projektin tiedostoihin valinnalla Tiedostot → Lisää → GitHub. Projektiin liitetty repo pysyy liittämishetken versiona, ja sen päivittää repon rivin valikosta ••• → Synkronoi nyt (Sync now).
 
@@ -54,28 +73,31 @@ Päivitykset: Copilot lukee repon jokaisella kysymyksellä, joten päivitykset n
 2. Valitse tekstikentän alta Add file → More uploads → Import code.
 3. Liitä repon osoite ja valitse Import.
 
-Ensimmäisellä kerralla Gemini pyytää linkittämään GitHub-tunnuksesi Google-tiliisi. Ilman linkitystä yksityistä repoa ei voi tuoda. Gemini-sovellusten toiminta (Keep Activity) pitää olla päällä. Työtilillä Workspace-ylläpitäjän pitää sallia sovellukset Geminissä.
+Repo on julkinen, joten sen voi tuoda ilman GitHub-tunnuksen linkitystä. Gemini-sovellusten toiminta (Keep Activity) pitää olla päällä. Työtilillä Workspace-ylläpitäjän pitää sallia sovellukset Geminissä.
 
 Päivitykset: tuotu repo pysyy tuontihetken versiona, ja yhdessä keskustelussa voi olla yksi repo. Tuo repo uudelleen jokaiseen uuteen keskusteluun.
 
 ## 3. Testaa
 
-Kysy tekoälyltä: "Lue Pro Growthin repo https://github.com/pro-growth-koulutus/ai-sales-master-2026-12 ja kerro, mitä ohjeita ja työpohjia siinä on."
+Linkki: anna tekoälylle linkki ja kysy: "Mitä työpohjia tässä tiedostossa on?"
+
+GitHub-liitäntä: kysy tekoälyltä: "Lue Pro Growthin repo https://github.com/pro-growth-koulutus/ai-sales-master-2026-12 ja kerro, mitä ohjeita ja työpohjia siinä on."
 
 ## Jos jäät jumiin
 
 Kysy apua omalta tekoälyltäsi. Se osaa neuvoa oman palvelunsa asetuksissa vaihe kerrallaan. Voit käyttää tätä kehotetta:
 
-"Haluan liittää GitHubin sinuun, jotta voit lukea yksityisen repon https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Minulla on GitHub-tunnus ja lukuoikeus repoon. Neuvo minua vaihe kerrallaan. Lähetän sinulle kuvakaappauksen ruudusta jokaisen vaiheen jälkeen."
+"Haluan liittää GitHubin sinuun, jotta voit lukea julkisen repon https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Minulla on GitHub-tunnus. Neuvo minua vaihe kerrallaan. Lähetän sinulle kuvakaappauksen ruudusta jokaisen vaiheen jälkeen."
 
 Valikot muuttuvat usein, joten näytä tekoälylle, mitä ruudulla näkyy. Kuvakaappaus on siihen paras tapa. Tekoäly näkee kuvasta, missä kohdassa olet, ja neuvoo seuraavan valinnan. Windowsissa kuvakaappaus otetaan näppäimillä Windows + Shift + S ja Macissa Cmd + Shift + 4, ja kuva liitetään keskusteluun. Rajaa kuvaan vain se ikkuna, jota kysymys koskee.
 
-Jos liittäminen ei onnistu, käytä tiedostoina saamiasi työpohjia. Kouluttajat auttavat myös koulutuspäivänä.
+Jos liittäminen ei onnistu, käytä linkkiä. Jos tekoäly ei avaa linkkiä, käytä tiedostona saamiasi työpohjia. Kouluttajat auttavat myös koulutuspäivänä.
 
 ## Lähteet
 
 * GitHub, kutsu organisaatioon: https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization
 * Claude: https://support.claude.com/en/articles/10167454-use-the-github-integration
+* Clauden tunnettu vika henkilökohtaisilla tilauksilla: https://github.com/anthropics/claude-code/issues/78761
 * ChatGPT: https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt
 * Copilot: liitin testattu kouluttajan Copilot-ympäristössä 4.12.2026
 * Gemini: https://support.google.com/gemini/answer/16176929

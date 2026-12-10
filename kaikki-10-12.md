@@ -350,7 +350,7 @@ Copilotin sarake olettaa Microsoft 365 Copilot -lisenssin ja Copilot-krediitit, 
 
 ### Ohjeet ja työpohjat omaan tekoälyyn
 
-Koulutuksen ohjeet ja työpohjat tekoälylle ovat Pro Growthin GitHub-repossa https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Liittäminen omaan tekoälyyn on vapaaehtoinen. Kutsun hyväksyminen ja liitos Claudeen, ChatGPT:hen, Copilotiin ja Geminiin on kuvattu tiedostossa [github-liitanta.md](github-liitanta.md). Jos liittäminen ei onnistu, saat työpohjat tiedostoina.
+Koulutuksen ohjeet ja työpohjat tekoälylle ovat Pro Growthin GitHub-repossa https://github.com/pro-growth-koulutus/ai-sales-master-2026-12. Liittäminen omaan tekoälyyn on vapaaehtoinen. Repo on julkinen. Tekoäly lukee työpohjat linkistä tai GitHub-liitännän kautta, ja molemmat reitit on kuvattu tiedostossa [github-liitanta.md](github-liitanta.md). Jos kumpikaan ei toimi, saat työpohjat tiedostona.
 
 ### Copilotin muut työkalut
 

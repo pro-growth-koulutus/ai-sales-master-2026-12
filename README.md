@@ -2,7 +2,7 @@
 
 Tässä repossa ovat AI Sales Master -ohjelman ohjeet ja työpohjat tekoälylle. Kun liität repon omaan tekoälypalveluusi, tekoäly toimii valmentajanasi ja työparinasi koko ohjelman ajan. Se käyttää harjoituksia, työpohjia ja tutkinnon ohjeita ja auttaa soveltamaan niitä omaan yritykseesi. Diaesitykset ja muut koulutuksen materiaalit jaetaan erikseen.
 
-Pro Growth päivittää repoa ohjelman aikana. ChatGPT lukee repon uusimman version jokaisella kysymyksellä. Copilot lukee uusimman version, kun GitHub-liitin on päällä. Claude lukee uusimman version, kun GitHub on yhdistetty Clauden liittimiin. Geminissä tuo repo uudelleen jokaiseen uuteen keskusteluun. Liittämisohje on tiedostossa [github-liitanta.md](github-liitanta.md).
+Pro Growth päivittää repoa ohjelman aikana. ChatGPT lukee repon uusimman version jokaisella kysymyksellä. Copilot lukee uusimman version, kun GitHub-liitin on päällä. Claude lukee uusimman version, kun GitHub on yhdistetty Clauden liittimiin. Geminissä tuo repo uudelleen jokaiseen uuteen keskusteluun. Repo on julkinen, joten tekoäly lukee tiedostot myös linkistä ilman liitäntää. Molemmat reitit ovat tiedostossa [github-liitanta.md](github-liitanta.md).
 
 ## Näin käytät repoa
 
@@ -17,11 +17,12 @@ Kysy omalta tekoälyltäsi samaan tapaan kuin kysyisit kouluttajalta. Esimerkkej
 
 ### Aloitus
 
-* [github-liitanta.md](github-liitanta.md): GitHub-kutsun hyväksyminen ja repon liittäminen Claudeen, ChatGPT:hen, Copilotiin ja Geminiin
+* [github-liitanta.md](github-liitanta.md): linkkireitti sekä repon liittäminen Claudeen, ChatGPT:hen, Copilotiin ja Geminiin
 * [palveluopas.md](palveluopas.md): toiminnot Claudessa, ChatGPT:ssä, Copilotissa ja Geminissä sekä asiakastiedon käyttö
 
 ### Koulutuspäivä 10.12.
 
+* [kaikki-10-12.md](kaikki-10-12.md): päivän 10.12. työpohjat, suunnittelupaikan perustaminen, muutossignaalit ja palveluopas yhdessä tiedostossa linkillä luettavaksi
 * [suunnittelupaikka/perustaminen.md](suunnittelupaikka/perustaminen.md): suunnittelupaikan perustaminen sekä työpohjat A ja B
 * [suunnittelupaikka/yritystiedot-pohja.md](suunnittelupaikka/yritystiedot-pohja.md): työpohja A tiedostona
 * [paiva-10-12/tyopohjat.md](paiva-10-12/tyopohjat.md): työpohjat C, E ja H sekä päivän jälkeen tehtävä työpohja D
