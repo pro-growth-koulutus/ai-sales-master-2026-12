@@ -67,6 +67,8 @@ Jos Teams ei salli sovellusta, yrityksesi Microsoft 365 -ylläpitäjä voi salli
 
 Päivitykset: Copilot lukee repon jokaisella kysymyksellä, joten päivitykset näkyvät heti.
 
+GitHubin oma Copilot (Copilot Business) ei kuulu koulutukseen, eikä sitä tarvitse pyytää.
+
 ### Gemini
 
 1. Avaa tietokoneella gemini.google.com. Mobiilisovellus ei tue repon tuontia.
