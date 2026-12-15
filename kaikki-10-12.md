@@ -172,6 +172,26 @@ esimerkkiyrityksen karttaa pohjana.
 
 **Tallennus:** tekoäly tallentaa kartan omaksi tiedostokseen tai taidoksi suunnittelupaikkaan. Kartta on muutosseurannan asetus ja myyntisuunnitelman kontaktointimallin lähtötieto.
 
+### Päivän jälkeen: nykytila ja kustannusrakenne
+
+Tällä kehotteella teet tutkinnon dokumentin 1 nykytilan ja kustannusrakenteen.
+
+**Työpohja D**
+
+```
+Auta minua kuvaamaan yritykseni nykytila ja kustannusrakenne tutkinnon dokumenttia varten. Kysy minulta yksi kysymys kerrallaan ja odota vastaustani:
+1. Mitä myymme, kenelle ja millä kanavilla, ja miten myynti tehdään nyt?
+2. Millä perusteilla hinnoittelemme, ja mitkä ovat katetavoitteemme?
+3. Mistä suurimmat tulomme koostuvat?
+4. Mitä talouden mittareita seuraan?
+5. Miten kustannukset muuttuvat vuonna 2027, ja mitä investointeja suunnittelemme?
+6. Mitkä ovat suurimmat menomme, ja miten ne ovat kehittyneet 2–3 vuoden aikana suhteessa tuloihin?
+7. Mitä kehittämistoimia tarvitaan, mitä on jo tehty, mitä vaikutuksia tavoitellaan ja mitä minä voin tehdä?
+Kokoa vastauksistani nykytilan kuvaus ja tekstit kustannusrakenteen kuuteen kohtaan. Kerro lopuksi kolme havaintoa, jotka vaikuttavat myynnin suunnitteluun. Älä arvaa lukuja, joita en anna.
+```
+
+Siirrä tekstit tutkinnon työpohjan kustannusrakenteen kohtiin.
+
 ### Tekoälylle
 
 1. Kun käyttäjä pyytää työpohjaa, lue se tästä tiedostosta ja lue käyttäjän yritystiedot.
