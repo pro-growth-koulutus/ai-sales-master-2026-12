@@ -203,8 +203,8 @@ Kirjauskäytännön ja CRM:n laadun tarkistuksen kehotteet ovat repon tiedostoss
 Breakout-huone, 3–4 henkeä, 10 min.
 
 1. Kerro työvaihe, jonka nimesit 10.12., ja mikä siinä on pullonkaula.
-2. Sparratkaa, mihin yhteen työvaiheeseen projektin voi rajata. Työvaihe voi olla myynnissä tai muussa työssä.
-3. Kirjoita rajattu työvaihe chattiin, kun palaatte pääsaliin.
+2. Sparratkaa, mitä projektiin kuuluu. Se voi olla yksi työvaihe tai useampi, myynnissä tai muussa työssä.
+3. Kirjoita projektisi rajaus chattiin, kun palaatte pääsaliin.
 
 ## Kotitehtävä ennen 28.1.
 
