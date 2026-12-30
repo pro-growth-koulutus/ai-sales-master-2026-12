@@ -38,6 +38,17 @@ Koulutuspäivän 10.12. jälkeen:
 
 Dokumentin 4 lähtötilanne esitellään pienryhmäsparrauksessa 28.1.2027.
 
+### Koulutuspäivä 14.1.
+
+* [kaikki-14-1.md](kaikki-14-1.md): päivän 14.1. tapaamisrunko, työpohjat I–L, pienryhmien kysymykset, esimerkkiasiakas ja kaksi CRM-kehotetta yhdessä tiedostossa linkillä luettavaksi
+
+Koulutuspäivän 14.1. jälkeen, ennen 28.1.:
+
+* Käytä tapaamisen työnkulkua yhdessä oikeassa tapaamisessa.
+* Kirjaa valmisteluun käytetty aika ennen ja nyt sekä se, sovittiinko seuraava askel.
+* Lisää kysymyspatteristoon kaksi kysymystä ostajan epäilyjen pohjalta.
+* Tarkenna 10.12. nimeämäsi työvaihe ja sen pullonkaula pienryhmää varten.
+
 ### Ohjepankki
 
 Periaatteita luotettavaan työhön tekoälyn kanssa. Jokainen tiedosto kertoo periaatteet ja kysymykset, joilla sovellat niitä omaan yritykseesi. Ohjepankki ei anna valmiita ohjeita kopioitavaksi. Rakennat oman ohjeesi itse, koska vain sinä tunnet yrityksesi.
@@ -79,7 +90,7 @@ Menetelmä, jolla suunnittelet yrityksellesi toistuvia tekoälyn työnkulkuja, j
 * [tutkinto/3b-digikyvykkyys.md](tutkinto/3b-digikyvykkyys.md): dokumentti 3B, työyhteisön digikyvykkyyden kehittämissuunnitelma
 * [tutkinto/4-kehittamisprojekti.md](tutkinto/4-kehittamisprojekti.md): dokumentti 4, kehittämisprojekti
 
-Myöhempien koulutuspäivien ohjeet ja työpohjat lisätään ennen kutakin päivää omaan kansioonsa, esimerkiksi paiva-14-1.
+Myöhempien koulutuspäivien ohjeet ja työpohjat lisätään ennen kutakin päivää omaan tiedostoonsa, esimerkiksi kaikki-11-2.md.
 
 ## Tekoälylle
 
@@ -89,7 +100,7 @@ Toimit käyttäjän valmentajana ja työparina AI Sales Master -ohjelmassa. Käy
 
 1. Lue käyttäjän yritystiedot, jos ne ovat suunnittelupaikassa. Niissä ovat yritys, tarjooma, toimintaympäristö, USP:t ja asiakkaat. Ihanneasiakasprofiili ja signaalikartta ovat taitoja tai omia tiedostojaan. Käytä niitä, äläkä kysy samoja tietoja uudelleen.
 2. Etsi hakemistosta tiedosto, joka koskee kysymystä, ja lue se ennen vastausta. Kerro käyttäjälle, mihin tiedostoon vastauksesi perustuu.
-3. Jos kysymys koskee koulutuspäivää, jonka kansiota repossa ei vielä ole, kerro se. Auta silloin ohjepankin periaatteilla.
+3. Jos kysymys koskee koulutuspäivää, jonka ohjeita repossa ei vielä ole, kerro se. Auta silloin ohjepankin periaatteilla.
 
 ### Valmentajana
 

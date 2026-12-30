@@ -23,8 +23,6 @@ jokaisesta löydöksestä, mitä lukija päättelisi ja miksi. Älä kirjoita
 tekstiä uudelleen.
 ```
 
-Hintaa haastava ostaja on saman tekniikan harjoitusversio: pyydä tarkastajaa esittämään ostaja, joka kyseenalaistaa hinnan, ja vastaa hänelle itse.
-
 ## Sovella omaan työhösi
 
 * Mitkä tuotoksesi menevät ulos niin, että virhe maksaa rahaa tai luottamusta?

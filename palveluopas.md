@@ -1,6 +1,6 @@
 # AI Sales Master: palveluopas
 
-Koulutuksessa esimerkit näytetään Claudella. Taulukosta näet, mistä sama toiminto löytyy ChatGPT:stä, Copilotista ja Geministä. Tiedot on tarkistettu palveluntarjoajien ohjeista 4.12.2026.
+Koulutuksessa esimerkit näytetään Claudella. Taulukosta näet, mistä sama toiminto löytyy ChatGPT:stä, Copilotista ja Geministä. Tiedot on tarkistettu palveluntarjoajien ohjeista 4.12.2026 ja taitojen rivi 30.12.2026.
 
 Valikot muuttuvat usein. Jos et löydä kohtaa, kysy palvelulta itseltään, esimerkiksi "Missä voin perustaa projektin ja liittää siihen ohjeet?", tai kysy kouluttajilta.
 
@@ -15,6 +15,7 @@ Copilotin sarake olettaa Microsoft 365 Copilot -lisenssin ja Copilot-krediitit, 
 | **Suunnittelupaikka** (pysyvä työtila koko ohjelmalle) | Projects (claude.ai/projects) → New project. Kaikilla tasoilla, ilmaisella enintään viisi projektia. | Vasemman valikon Projects → uusi projekti. Kaikilla tasoilla. | Copilot Chatin projekti (Projects). Projektissa on oma tallennustila, ja liittimet toimivat siinä. Liittimen saa päälle vasta ensimmäisen viestin jälkeen, joten aloita keskustelu ilman liitintä. Projekti ei kuluta krediittejä. | Skill. Gemit siirtyivät asetuksiin 17.11.2026, ja Workspace-yritystileillä skillit korvaavat ne aikaisintaan 1.3.2027. Ohjelma jatkuu toukokuuhun, joten perusta suunnittelupaikka skilliksi. Jos tililläsi ei vielä ole skillejä, käytä Gemiä ja siirrä se skilliksi ennen maaliskuuta 2027. |
 | **Ohjeet** (työpohja B) | Projektissa Set project instructions. Projektiohjeet vaativat maksullisen tason. | Projektin ••• → Project settings → ohjeet. Ohjeet koskevat vain projektia. | Projektin ohjeen tekstikenttä. Coworkissa Customize → Preferences antaa henkilökohtaiset ohjeet kaikkiin tehtäviin, ja omat taidot ovat SKILL.md-tiedostoja OneDriven kansiossa Documents/Cowork/Skills. | Skillin tai Gemin ohjeet (instructions). |
 | **Tiedostot** (työpohja A ja muu aineisto) | Projektin tietopankin + -painike. | Projektiin ladatut tiedostot. Tiedostojen määrä riippuu tasosta. | Projektin tallennustila. Tekoäly tallentaa muokatun Word-tiedoston sinne uutena versiona. Markdown-tiedosto tallentuu OneDriveen eikä näy projektissa, joten pidä työpaperit ja yritystiedot Word-tiedostoina. Keskusteluun voi lisäksi liittää tiedoston koneelta, OneDrivesta, SharePointista tai Teamsista. | Skilliin voi liittää viitetiedostoja. Gemissä Knowledge → Add files: koneelta tai Drivesta. |
+| **Taidot** (toistuvan tehtävän menetelmä, kuten profiili tai tapaamisen työnkulku) | Customize → Skills. Uudessa näkymässä taidot ovat kohdassa Plugins. Kaikilla tasoilla. Vaatii, että koodin suoritus ja tiedostojen luonti on päällä asetuksissa. | Plugins → välilehti Skills. Business-, Enterprise- ja Edu-tasoilla. Henkilökohtaisella tilillä taidot eivät välttämättä vielä näy, ja silloin menetelmä tallennetaan tiedostona projektiin. | Coworkin taito: SKILL.md-tiedosto OneDriven kansiossa Documents/Cowork/Skills. Copilot Chatissa menetelmä on Word-tiedostona projektissa. | Skill. Gemissä menetelmä on viitetiedostona kohdassa Knowledge. |
 | **Verkkohaku** | Chat-ikkunan + → Web search. Uudessa Claude-näkymässä kytkintä ei ole, ja Claude hakee verkosta tarvittaessa. Team- ja Enterprise-tilillä omistajan pitää ensin sallia haku. | Chat-ikkunan + -valikosta verkkohaku. | Copilot Chatissa oikean yläkulman ••• → Web search -kytkin. Coworkissa käyttäjän kytkintä ei ole. Organisaatio voi estää haun, ja silloin kysy ylläpitäjältä. | Gemini käyttää Google-hakua osassa vastauksista. Lähteet näet vastauksen Sources-painikkeesta, ja G-painike tarkistaa vastauksen hakua vasten. |
 | **Ajastettu tehtävä** | Vasemman sivupalkin Scheduled. Maksullisilla tasoilla. | Vasemman sivupalkin Scheduled, tai pyydä keskustelussa ajastamaan tehtävä. | Coworkin ajastukset ja automaatiot, tai Copilot Chatin vastauksen alla ••• → Schedule this prompt. Ajastukset vaativat Microsoft 365 Copilot -lisenssin. | Settings and help → Scheduled actions, tai pyydä keskustelussa. Aktiivisia ajastuksia voi olla enintään 10. |
 
@@ -66,6 +67,8 @@ Suunnittele ja testaa Copilot Chatin projektissa. Krediittejä kuluttaviin työk
 * Claude, projektiohjeet maksullisilla tasoilla: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features
 * Claude, verkkohaku: https://support.claude.com/en/articles/10684626-enable-and-use-web-search
 * Claude, ajastetut tehtävät: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
+* Claude, taidot: https://support.claude.com/en/articles/12512180, katsottu 30.12.2026
+* ChatGPT, taidot: https://help.openai.com/en/articles/20001066, katsottu 30.12.2026
 * ChatGPT, projektit: https://help.openai.com/en/articles/10169521
 * ChatGPT, ajastetut tehtävät: https://help.openai.com/en/articles/10291617
 * Copilot Chatin projektit: katsottu Copilotista 7.12.2026

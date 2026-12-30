@@ -15,6 +15,10 @@ Päivän 10.12. työpohjat, suunnittelupaikan perustaminen, muutossignaalien seu
 
 https://raw.githubusercontent.com/pro-growth-koulutus/ai-sales-master-2026-12/main/kaikki-10-12.md
 
+Päivän 14.1. tapaamisrunko, työpohjat I–L ja pienryhmien kysymykset ovat tässä tiedostossa:
+
+https://raw.githubusercontent.com/pro-growth-koulutus/ai-sales-master-2026-12/main/kaikki-14-1.md
+
 Anna linkki tekoälylle ennen ensimmäistä pyyntöä, esimerkiksi: "Lue tämä tiedosto ja tee yritystiedot työpohjalla A." Tekoälyn verkkohaun tai sivujen avaamisen pitää olla päällä. Copilotissa yrityksen ylläpitäjä voi rajata verkkohaun pois. Silloin käytä GitHub-liitäntää tai tiedostoa.
 
 Repon muut tiedostot avautuvat samalla tavalla. Osoitteessa vaihtuu vain tiedoston polku, esimerkiksi https://raw.githubusercontent.com/pro-growth-koulutus/ai-sales-master-2026-12/main/paiva-10-12/tyopohjat.md.

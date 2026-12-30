@@ -136,8 +136,8 @@ tai anna taulukkokaavat. Älä täytä arvoja ilman todistetta.
 Lue repon tiedosto tyonkulut/crm-ja-tekoaly.md. Liitän avoimet kauppani:
 vaihe, vaiheen alkupäivä, seuraava askel ja sen päivä. Listaa kaupat, joilla
 ei ole seuraavaa askelta tai joiden askeleen päivä on mennyt, ja kaupat, jotka
-ovat olleet samassa vaiheessa yli [montako] päivää. Kysy minulta jokaisen
-kaupan seuraava askel, äläkä keksi sitä.
+ovat olleet samassa vaiheessa yli [montako] päivää. Vertaa päiviä tähän
+päivään. Kysy minulta listattujen kauppojen seuraava askel, äläkä keksi sitä.
 ```
 
 **Lisämyynti ja uinuvat asiakkaat:**
@@ -147,8 +147,8 @@ Lue repon tiedosto tyonkulut/crm-ja-tekoaly.md, luku Asiakkuus. Liitän
 asiakaslistan: yritys, ostetut tuotteet, viimeisin osto, viimeisin yhteys,
 avoimet kaupat ja suoramarkkinointikielto, ilman yhteyshenkilöitä.
 Kysy ensin valintaehdot. Laske sitten koodilla tai taulukkokaavoilla
-lisämyynnin kohteet ja uinuvat asiakkaat, ja rajaa pois kiellon antaneet ja
-asiakkaat, joilla on avoin kauppa.
+lisämyynnin kohteet, jotka eivät vielä osta tuotetta, ja uinuvat asiakkaat.
+Rajaa molemmista pois kiellon antaneet ja asiakkaat, joilla on avoin kauppa.
 ```
 
 ## Esimerkki: Esimerkki Konepajan kauppojen vaiheet
