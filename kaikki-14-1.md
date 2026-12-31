@@ -96,7 +96,7 @@ Breakout-huone, 3–4 henkeä, 8 min.
 2. Ideoikaa yhdessä, mikä tieto tai kysymys vastaa siihen tapaamisessa.
 3. Kirjoittakaa ryhmän paras vastaus chattiin, kun palaatte pääsaliin.
 
-## Tehtävä 3: kirjaus ja oma työnkulku
+## Tehtävä 3: tapaamisen kirjaus tekoälyllä
 
 Kirjoita viimeisimmästä oikeasta tapaamisestasi 2–3 virkkeen kertomus: milloin tapasitte, keitä oli mukana, mitä asiakas kertoi ja mitä sovittiin.
 
